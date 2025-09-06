@@ -1,0 +1,1 @@
+export default function App(){ return (<div style={{padding:20}}>Nahrání UI se не вдалося. Повідом, і я перезберу ще раз.</div>); }

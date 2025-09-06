@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: #c9c9c9; border-radius: 8px; }
+*::-webkit-scrollbar-track { background: #efefef; }
+.dark *::-webkit-scrollbar-thumb { background: #2e2e2e; }
+.dark *::-webkit-scrollbar-track { background: #0a0a0a; }
